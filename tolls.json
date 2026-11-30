@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T02:22:49.147842Z",
+    "last_updated": "2026-11-30T02:48:06.751811Z",
     "is_verified": true
   },
   "fuel_prices": {
@@ -15,7 +15,7 @@
       "lpg": 50.21
     },
     "izmir": {
-      "gasoline": 69.64,
+      "gasoline": 69.63,
       "diesel": 85.92,
       "lpg": 50.03
     }
