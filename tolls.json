@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T01:50:48.000579Z",
+    "last_updated": "2026-12-18T00:50:55.994209Z",
     "is_verified": true
   },
   "fuel_prices": {
     "istanbul": {
-      "gasoline": 74.83,
-      "diesel": 85.78,
+      "gasoline": 74.84,
+      "diesel": 85.8,
       "lpg": 46.65
     },
     "ankara": {
-      "gasoline": 75.85,
-      "diesel": 86.96,
+      "gasoline": 75.86,
+      "diesel": 86.97,
       "lpg": 47.01
     },
     "izmir": {
-      "gasoline": 76.11,
+      "gasoline": 76.13,
       "diesel": 87.24,
       "lpg": 46.68
     }
